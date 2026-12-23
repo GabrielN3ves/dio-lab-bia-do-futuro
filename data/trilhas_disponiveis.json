@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Destravando Sinais e Frações",
+    "nivel": "basico",
+    "foco": "Operações com sinais, ordem de resolução e conversão entre fração/decimal",
+    "tempo_estimado": "2 sessões online",
+    "indicado_para": "Quem erra o sinal no meio da conta ou trava com frações"
+  },
+  {
+    "nome": "Porcentagem sem Decoreba",
+    "nivel": "intermediario",
+    "foco": "Fatores multiplicativos, aumentos e descontos sucessivos",
+    "tempo_estimado": "2 sessões online",
+    "indicado_para": "Quem decorou regra de três mas erra problemas com variações acumuladas"
+  },
+  {
+    "nome": "Traduzindo Enunciados para Equações",
+    "nivel": "intermediario",
+    "foco": "Identificação de incógnitas e montagem de equações do 1º grau",
+    "tempo_estimado": "3 sessões online",
+    "indicado_para": "Quem sabe resolver a conta pronta mas não sabe montá-la a partir do texto"
+  }
+]
