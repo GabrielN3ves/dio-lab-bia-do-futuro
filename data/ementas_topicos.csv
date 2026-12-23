@@ -1,0 +1,5 @@
+topico,pre_requisito,erro_comum,foco_logico
+regra_de_sinais,operacoes_basicas,confundir_soma_com_multiplicacao,"Subtrair é somar o oposto; sinais iguais na multiplicação mantêm ou invertem a direção na reta numérica"
+porcentagem,fracoes_e_decimais,somar_porcentagens_sucessivas_diretamente,"Aumento/desconto sucessivo aplica o fator sobre o novo valor, não sobre o valor inicial"
+equacao_1_grau,regra_de_sinais,passar_para_o_outro_lado_sem_entender_inversao,"Manter a balança equilibrada aplicando a mesma operação nos dois lados"
+interpretacao_enunciados,leitura_matematica,aplicar_formula_sem_identificar_variaveis,"Traduzir relações do texto para expressões antes de calcular"
