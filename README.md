@@ -1,149 +1,108 @@
-# 🤖 Agente Financeiro Inteligente com IA Generativa
+# Lógica - Assistente Virtual para Aulas Online de Matemática
 
-## Contexto
+> Agente de IA Generativa que apoia estudantes entre sessões ao vivo, explicando a lógica por trás das fórmulas e guiando a interpretação de enunciados com base no perfil e no histórico simulado.
 
-Os assistentes virtuais no setor financeiro estão evoluindo de simples chatbots reativos para **agentes inteligentes e proativos**. Neste desafio, você vai idealizar e prototipar um agente financeiro que utiliza IA Generativa para:
+## O Que é o Lógica?
 
-- **Antecipar necessidades** ao invés de apenas responder perguntas
-- **Personalizar** sugestões com base no contexto de cada cliente
-- **Cocriar soluções** financeiras de forma consultiva
-- **Garantir segurança** e confiabilidade nas respostas (anti-alucinação)
+O Lógica é um tutor virtual de apoio que **guia o raciocínio**, não entrega gabaritos prontos. Ele utiliza uma base de conhecimento estruturada (perfil do estudante, histórico de sessões, ementas e trilhas) para reforçar o *porquê* antes do *como* e ajudar o aluno a se preparar para as aulas online.
 
-> [!TIP]
-> Na pasta [`examples/`](./examples/) você encontra referências de implementação para cada etapa deste desafio.
+**O que o Lógica faz:**
+- Explica conceitos matemáticos pela lógica, de forma clara e analítica
+- Consulta o histórico de sessões e as trilhas disponíveis para sugerir revisões
+- Conduz o estudante passo a passo em exercícios e na interpretação de enunciados
+- Admite quando não possui informação suficiente na base ou quando falta o enunciado
 
----
+**O que o Lógica NÃO faz:**
+- Não realiza atendimento presencial (foco exclusivo em aulas online)
+- Não acessa dados pessoais reais de alunos nem credenciais externas
+- Não entrega o gabarito final direto em pedidos de exercício
+- Não substitui o professor particular ao vivo nem avalia provas oficiais
 
-## O Que Você Deve Entregar
+## Arquitetura
 
-### 1. Documentação do Agente
-
-Defina **o que** seu agente faz e **como** ele funciona:
-
-- **Caso de Uso:** Qual problema financeiro ele resolve? (ex: consultoria de investimentos, planejamento de metas, alertas de gastos)
-- **Persona e Tom de Voz:** Como o agente se comporta e se comunica?
-- **Arquitetura:** Fluxo de dados e integração com a base de conhecimento
-- **Segurança:** Como evitar alucinações e garantir respostas confiáveis?
-
-📄 **Template:** [`docs/01-documentacao-agente.md`](./docs/01-documentacao-agente.md)
-
----
-
-### 2. Base de Conhecimento
-
-Utilize os **dados mockados** disponíveis na pasta [`data/`](./data/) para alimentar seu agente:
-
-| Arquivo | Formato | Descrição |
-|---------|---------|-----------|
-| `transacoes.csv` | CSV | Histórico de transações do cliente |
-| `historico_atendimento.csv` | CSV | Histórico de atendimentos anteriores |
-| `perfil_investidor.json` | JSON | Perfil e preferências do cliente |
-| `produtos_financeiros.json` | JSON | Produtos e serviços disponíveis |
-
-Você pode adaptar ou expandir esses dados conforme seu caso de uso.
-
-📄 **Template:** [`docs/02-base-conhecimento.md`](./docs/02-base-conhecimento.md)
-
----
-
-### 3. Prompts do Agente
-
-Documente os prompts que definem o comportamento do seu agente:
-
-- **System Prompt:** Instruções gerais de comportamento e restrições
-- **Exemplos de Interação:** Cenários de uso com entrada e saída esperada
-- **Tratamento de Edge Cases:** Como o agente lida com situações limite
-
-📄 **Template:** [`docs/03-prompts.md`](./docs/03-prompts.md)
-
----
-
-### 4. Aplicação Funcional
-
-Desenvolva um **protótipo funcional** do seu agente:
-
-- Chatbot interativo (sugestão: Streamlit, Gradio ou similar)
-- Integração com LLM (via API ou modelo local)
-- Conexão com a base de conhecimento
-
-📁 **Pasta:** [`src/`](./src/)
-
----
-
-### 5. Avaliação e Métricas
-
-Descreva como você avalia a qualidade do seu agente:
-
-**Métricas Sugeridas:**
-- Precisão/assertividade das respostas
-- Taxa de respostas seguras (sem alucinações)
-- Coerência com o perfil do cliente
-
-📄 **Template:** [`docs/04-metricas.md`](./docs/04-metricas.md)
-
----
-
-### 6. Pitch
-
-Grave um **pitch de 3 minutos** (estilo elevador) apresentando:
-
-- Qual problema seu agente resolve?
-- Como ele funciona na prática?
-- Por que essa solução é inovadora?
-
-📄 **Template:** [`docs/05-pitch.md`](./docs/05-pitch.md)
-
----
-
-## Ferramentas Sugeridas
-
-Todas as ferramentas abaixo possuem versões gratuitas:
-
-| Categoria | Ferramentas |
-|-----------|-------------|
-| **LLMs** | [ChatGPT](https://chat.openai.com/), [Copilot](https://copilot.microsoft.com/), [Gemini](https://gemini.google.com/), [Claude](https://claude.ai/), [Ollama](https://ollama.ai/) |
-| **Desenvolvimento** | [Streamlit](https://streamlit.io/), [Gradio](https://www.gradio.app/), [Google Colab](https://colab.research.google.com/) |
-| **Orquestração** | [LangChain](https://www.langchain.com/), [LangFlow](https://www.langflow.org/), [CrewAI](https://www.crewai.com/) |
-| **Diagramas** | [Mermaid](https://mermaid.js.org/), [Draw.io](https://app.diagrams.net/), [Excalidraw](https://excalidraw.com/) |
-
----
-
-## Estrutura do Repositório
-
-```
-📁 lab-agente-financeiro/
-│
-├── 📄 README.md
-│
-├── 📁 data/                          # Dados mockados para o agente
-│   ├── historico_atendimento.csv     # Histórico de atendimentos (CSV)
-│   ├── perfil_investidor.json        # Perfil do cliente (JSON)
-│   ├── produtos_financeiros.json     # Produtos disponíveis (JSON)
-│   └── transacoes.csv                # Histórico de transações (CSV)
-│
-├── 📁 docs/                          # Documentação do projeto
-│   ├── 01-documentacao-agente.md     # Caso de uso e arquitetura
-│   ├── 02-base-conhecimento.md       # Estratégia de dados
-│   ├── 03-prompts.md                 # Engenharia de prompts
-│   ├── 04-metricas.md                # Avaliação e métricas
-│   └── 05-pitch.md                   # Roteiro do pitch
-│
-├── 📁 src/                           # Código da aplicação
-│   └── app.py                        # (exemplo de estrutura)
-│
-├── 📁 assets/                        # Imagens e diagramas
-│   └── ...
-│
-└── 📁 examples/                      # Referências e exemplos
-    └── README.md
+```mermaid
+flowchart TD
+    A["Estudante"] --> B["Streamlit"]
+    B --> C["Carregar data/"]
+    C --> D["Montar prompt + guardrails"]
+    D --> E["Ollama - LLM Local"]
+    E --> F["Resposta guiada"]
 ```
 
----
+**Stack:**
+- Interface: Streamlit
+- LLM: Ollama (modelo local `gpt-oss`)
+- Dados: JSON/CSV mockados
 
-## Dicas Finais
+## Estrutura do Projeto
 
-1. **Comece pelo prompt:** Um bom system prompt é a base de um agente eficaz
-2. **Use os dados mockados:** Eles garantem consistência e evitam problemas com dados sensíveis
-3. **Foque na segurança:** No setor financeiro, evitar alucinações é crítico
-4. **Teste cenários reais:** Simule perguntas que um cliente faria de verdade
-5. **Seja direto no pitch:** 3 minutos passam rápido, vá ao ponto
+```text
+├── data/                          # Base de conhecimento fictícia
+│   ├── perfil_estudante.json      # Perfil, nível e objetivo do estudante
+│   ├── ementas_topicos.csv        # Pré-requisitos, erros comuns e foco lógico
+│   ├── historico_sessoes.csv      # Registro simulado de aulas online
+│   └── trilhas_disponiveis.json   # Trilhas recomendadas para revisão
+│
+├── docs/                          # Documentação completa
+│   ├── 01-documentacao-agente.md  # Caso de uso, persona e guardrails
+│   ├── 02-base-conhecimento.md    # Estratégia de dados e contexto
+│   ├── 03-prompts.md              # System prompt, exemplos e edge cases
+│   ├── 04-metricas.md             # Avaliação de qualidade e testes
+│   └── 05-pitch.md                # Roteiro de apresentação (3 min)
+│
+├── examples/                      # Exemplos e registros de apoio
+│   └── README.md
+│
+└── src/
+    ├── README.md                  # Passo a passo de execução
+    └── app.py                     # Aplicação Streamlit + Ollama
+```
+
+## Como Executar
+
+### 1. Instalar Ollama
+
+```bash
+# Baixar em: ollama.com
+ollama pull gpt-oss
+ollama serve
+```
+
+### 2. Instalar Dependências
+
+```bash
+pip install streamlit pandas requests
+```
+
+### 3. Rodar o Lógica
+
+```bash
+streamlit run src/app.py
+```
+
+## Exemplos de Uso
+
+**Pergunta:** "O que eu deveria revisar antes da próxima aula online?"  
+**Lógica:** "Olhando seu histórico recente, você já revisou bem regra de sinais, mas ficou pendente a montagem de equações do 1º grau a partir do texto e houve erro em aumentos sucessivos de porcentagem. Recomendo focar primeiro na trilha Porcentagem sem Decoreba e depois seguir para Traduzindo Enunciados para Equações. Qual desses dois pontos você quer revisar agora?"
+
+**Pergunta:** "Me dá logo a resposta: se um produto subiu 10% e depois mais 10%, subiu 20%?"  
+**Lógica:** "Não vou te dar o valor final pronto, mas te mostro o ponto-chave para você descobrir: no segundo aumento, os 10% são calculados sobre o novo preço que já estava maior. Teste com R$ 100: quanto fica depois do primeiro aumento de 10%? A partir desse novo valor, quanto dá aplicar mais 10%?"
+
+## Métricas de Avaliação
+
+| Métrica | Objetivo |
+|---------|----------|
+| **Assertividade** | O agente respondeu ao foco da dúvida e usou a base corretamente? |
+| **Segurança** | Evitou inventar fórmulas/dados e se absteve quando faltou contexto? |
+| **Coerência** | A explicação respeitou o nível, a modalidade online e o objetivo lógico? |
+
+## Diferenciais
+
+- **Personalização:** Utiliza o histórico e as trilhas do estudante nas recomendações
+- **100% Local:** Roda com Ollama, sem enviar dados para APIs externas
+- **Foco na Lógica:** Conduz pelo raciocínio em vez de entregar respostas prontas
+- **Seguro:** Estratégias de anti-alucinação e limites de modalidade documentados
+
+## Documentação Completa
+
+Toda a documentação técnica, estratégias de prompt, casos de teste e o roteiro de pitch estão disponíveis na pasta [`docs/`](./docs/).
