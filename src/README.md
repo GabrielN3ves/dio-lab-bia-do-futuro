@@ -1,31 +1,17 @@
-# Código da Aplicação
+# Lógica — Assistente Virtual para Aulas Online de Matemática
 
-Esta pasta contém o código do seu agente financeiro.
+Projeto desenvolvido no Lab **Construa Seu Assistente Virtual Com Inteligência Artificial** (DIO), adaptado para apoio a aulas **exclusivamente online** de matemática com foco em entender a lógica por trás das fórmulas e evitar respostas inventadas.
 
-## Estrutura Sugerida
+## Estrutura do Repositório
 
-```
-src/
-├── app.py              # Aplicação principal (Streamlit/Gradio)
-├── agente.py           # Lógica do agente
-├── config.py           # Configurações (API keys, etc.)
-└── requirements.txt    # Dependências
-```
+- `data/` — Base de conhecimento fictícia (`perfil_estudante.json`, `trilhas_disponiveis.json`, `historico_sessoes.csv`, `ementas_topicos.csv`).
+- `docs/` — Documentação (`01-documentacao-agente.md` a `05-pitch.md`).
+- `src/app.py` — Aplicação CLI que carrega `data/`, injeta o contexto e consulta o LLM.
 
-## Exemplo de requirements.txt
-
-```
-streamlit
-openai
-python-dotenv
-```
-
-## Como Rodar
+## Como Executar
 
 ```bash
-# Instalar dependências
-pip install -r requirements.txt
+pip install google-genai pandas
+export GEMINI_API_KEY="sua_chave_aqui"
+python src/app.py
 
-# Rodar a aplicação
-streamlit run app.py
-```
