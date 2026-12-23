@@ -1,0 +1,10 @@
+{
+  "nome": "Lucas Mendes",
+  "idade": 16,
+  "serie": "2º ano do Ensino Médio",
+  "modalidade": "online",
+  "nivel_base": "intermediario_com_lacunas",
+  "objetivo_principal": "Entender a lógica por trás das fórmulas e destravar na interpretação de enunciados",
+  "topicos_prioritarios": ["porcentagem", "equacao_1_grau", "regra_de_sinais"],
+  "prefere_explicacao_passo_a_passo": true
+}
