@@ -1,29 +1,21 @@
-# Pitch (3 minutos)
+# Pitch do Projeto
 
-> [!TIP]
-> Você pode usar alguns slides pra apoiar no seu Pitch e mostrar sua solução na prática.
- 
-## Roteiro Sugerido
+## Roteiro 
 
-### 1. O Problema (30 seg)
-> Qual dor do cliente você resolve?
+### 1. O Problema (30s)
+Muitos estudantes com dificuldade em matemática travam na interpretação de enunciados e acabam decorando fórmulas sem entender a lógica por trás delas. Quando estudam sozinhos fora do horário da aula online, falta um apoio imediato que destrave o raciocínio sem simplesmente entregar o gabarito pronto.
 
-[Sua descrição aqui]
+### 2. A Solução (45s)
+Criei o **Lógica**, um tutor virtual de apoio para aulas exclusivamente online de matemática. Ele atua entre as sessões ao vivo, ajudando o estudante a entender o *porquê* de cada regra e a dar o próximo passo na resolução de forma guiada.
 
-### 2. A Solução (1 min)
-> Como seu agente resolve esse problema?
+### 3. Como Funciona (45s)
+O assistente usa uma base de conhecimento estruturada na pasta `data/` (perfil do estudante, histórico de sessões, ementas com erros comuns e trilhas disponíveis). Antes de responder, o sistema injeta esse contexto no prompt junto com regras rígidas de segurança: não entregar resposta pronta direto, não inventar informações fora da base e admitir quando falta enunciado.
 
-[Sua descrição aqui]
+### 4. Resultados e Diferencial (30s)
+Nos cenários de teste, o agente manteve o foco em ensinar pela lógica, recusou perguntas fora do escopo e respeitou o limite da modalidade online. O diferencial está em transformar uma IA genérica em um tutor previsível, seguro e personalizado ao histórico real do aluno.
 
-### 3. Demonstração (1 min)
-> Mostre o agente funcionando (pode ser gravação de tela)
-
-[Descreva o que será mostrado]
-
-### 4. Diferencial e Impacto (30 seg)
-> Por que essa solução é inovadora e qual é o impacto dela na sociedade?
-
-[Sua descrição aqui]
+### 5. Próximos Passos (30s)
+Evoluir a leitura estática dos arquivos para uma busca dinâmica por tópico (RAG) e conectar o histórico a um painel simples onde o professor possa acompanhar as dúvidas mais frequentes antes da próxima aula online.
 
 ---
 
